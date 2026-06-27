@@ -1,16 +1,32 @@
-# Industrial Leak Detection System
+# Multi Modal Industrial Air Leak Detection System
 
-## 🚨 Problem
-Industrial leaks are difficult to detect early and expensive to monitor.
+## Overview
 
-## 💡 Solution
-Developed a low-cost multi-sensor system using IoT.
+An industrial safety system designed to detect gas leaks using multiple sensors and embedded systems.
 
-## 🛠 Tech Used
-ESP32, Gas Sensor, FFT, ThingSpeak, Telegram
+## Features
 
-## ⚙️ Working
-Sensors detect abnormalities → ESP processes → sends alert
+- Gas leak detection using MQ sensor
+- Acoustic sensing for leak detection
+- Pressure monitoring
+- Real-time alert generation
+- Industrial safety monitoring
 
-## 📈 Result
-Real-time alerts under ₹1500 system
+## Components Used
+
+- ESP32
+- MQ Gas Sensor
+- Buzzer
+- OLED Display
+
+## Technologies Used
+
+- Embedded C
+- Arduino IDE
+- IoT Monitoring
+
+## Applications
+
+- Industrial Pipeline Monitoring
+- Factory Safety Systems
+- Chemical Plant Monitoring
